@@ -6,7 +6,7 @@
 
 APPLET_ID = "linspectacles-file-handles"
 APPLET_NAME = "File Handles"
-APPLET_VERSION = "0.0.8"
+APPLET_VERSION = "0.0.9"
 APPLET_AUTHOR = "brunonlinespace"
 APPLET_EDITOR = "brunonlinespace"
 APPLET_ORGANIZATION_ID = "linspectacles"
